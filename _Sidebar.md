@@ -1,2 +1,2 @@
 * [Home](https://github.com/Fruitschinpo/sn-backend/wiki)
-* [Getting started](Gettingstarted)
+* [Getting started](Getting-started)
