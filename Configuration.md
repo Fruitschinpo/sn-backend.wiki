@@ -18,6 +18,8 @@ To change the database config edit it in the [db.clj](https://github.com/Fruitsc
 
 ## Server
 We use the Jetty adapter and run it on port 3000.
+
+Change the config in [core.clj](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/core.clj)
 ```
 (defn -main 
   "Main method for the server, runs a jetty server on port 3000 with our app handler"  []
