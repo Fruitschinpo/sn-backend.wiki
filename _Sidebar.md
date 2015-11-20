@@ -1,2 +1,2 @@
-* [Home](#home)
-* [Configuration](#configuration)
+* [Home]()
+* [Configuration](Configuration)
