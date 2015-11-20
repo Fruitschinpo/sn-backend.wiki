@@ -3,12 +3,14 @@
 2. [Server] (#server)
 
 ## Database
-`(defdb ^{:dynamic false} db (mysql {:db "sortnight"
+```
+(defdb ^{:dynamic false} db (mysql {:db "sortnight"
                        :user "sortnight"
                        :password "secret"
                        :host "localhost"
                        :port "3306"
-                       :delimiters ""}))`
+                       :delimiters ""}))
+```
 To change the database config edit it in the [db.clj](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/db.clj) file.
 
 ## Server
