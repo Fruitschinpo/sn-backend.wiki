@@ -1,5 +1,5 @@
 ## Clojure
-Learning clojure is not as hard as learning java. NOTHING IS IMPOSSIBLE.
+Learning clojure is not as hard as learning java. **NOTHING IS IMPOSSIBLE**.
 
 Some good resources to read and follow to get feel for it are:
 * [BraveClojure](http://www.braveclojure.com/introduction/)
