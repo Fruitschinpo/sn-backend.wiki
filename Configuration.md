@@ -14,7 +14,7 @@ Our database config looks like this:
 ```
 Make sure your database has a sortnight user, with the password secret. And that your mysql server is running on port 3306. The defdb method is from SQLKorma.
 
-Change the config in [db.clj](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/db.clj) file.
+Change the config in [db.clj](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/db.clj)
 
 ## Server
 We use the Jetty adapter and run it on port 3000.
