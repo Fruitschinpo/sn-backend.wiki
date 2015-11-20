@@ -3,6 +3,7 @@
 2. [Server] (#server)
 
 ## Database
+Our database config looks like this:
 ```
 (defdb ^{:dynamic false} db (mysql {:db "sortnight"
                        :user "sortnight"
@@ -11,6 +12,8 @@
                        :port "3306"
                        :delimiters ""}))
 ```
+Make sure your database has a sortnight user, with the password secret. And that your mysql server is running on port 3306. The defdb method is from SQLKorma.
+
 To change the database config edit it in the [db.clj](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/db.clj) file.
 
 ## Server
