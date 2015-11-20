@@ -2,5 +2,4 @@
 * [Learning](Learning)
 * [Libraries](Libraries)
 * [Configuration](Configuration)
-* [Getting started](Getting-started)
 * [FAQ](FAQ)
