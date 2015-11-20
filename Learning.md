@@ -7,6 +7,6 @@ Some good resources to read and follow to get feel for it are:
 
 BraveClojure is really easy to follow, and I suggest you use Emacs, he covers a guide for how to get a good emacs environment setup. Just follow the steps.
 
-The Getting Started is the collection of all resources related to getting started with clojure.
+The Getting Started is the collection of all resources related to getting started with clojure. I encourage you to have a look at some of the books and other resources posted on the getting started page.
 
 Emacs is availabe for windows/mac/linux
