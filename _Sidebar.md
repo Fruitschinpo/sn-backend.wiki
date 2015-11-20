@@ -1,4 +1,5 @@
 * [Home](https://github.com/Fruitschinpo/sn-backend/wiki)
+* [Learning](Learning)
 * [Libraries](Libraries)
 * [Configuration](Configuration)
 * [Getting started](Getting-started)
