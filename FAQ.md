@@ -26,5 +26,5 @@ We use the Dire library to write our error management.
 **WE DO NOT WRITE ERROR CODE IN THE DB.CLJ FILE** 
 
 That's since we wan't to keep our queries simple and sweet. The error management code will go in the specific file. For example,
-in the [user.clj](the [search.clj](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/user.clj)
+in the [user.clj](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/user.clj)
 has error validation if the user already exists. To see how you write your error checks, please consult the [Dire documentation](https://github.com/MichaelDrogalis/dire)
