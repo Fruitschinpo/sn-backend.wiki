@@ -13,6 +13,8 @@ Say you've created a "/search/movie" route:
     (search-for-movie request))
 ```
 
+Edit your apache config file. e.g /etc/apache2/httpd.conf.
+Find your httpd.conf or apache.conf and edit it and add the proxy pass.
 Then the ProxyPass in apache will look like this:
 ```
 ProxyPass "/search/movie" "http://localhost:3000/search/movie"
