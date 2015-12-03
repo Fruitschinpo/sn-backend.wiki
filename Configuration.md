@@ -3,6 +3,11 @@
 2. [Server] (#server)
 
 ## Database
+
+### Connect to database with CLI
+```
+mysql -u sortnight -p sortnight
+```
 Our database config looks like this:
 ```
 (defdb ^{:dynamic false} db (mysql {:db "sortnight"
