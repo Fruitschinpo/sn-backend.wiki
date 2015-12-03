@@ -8,6 +8,7 @@
 ```
 mysql -u sortnight -p sortnight
 ```
+### DB-Conf
 Our database config looks like this:
 ```
 (defdb ^{:dynamic false} db (mysql {:db "sortnight"
