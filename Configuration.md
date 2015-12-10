@@ -18,6 +18,7 @@ USE sortnight;
 
 ### Create sortnight user in database
 Once you have a sortnight database, and you're connected to the database server.
+
 Then create a sortnight user and give it access to the database:
 ```
 CREATE USER 'sortnight'@'localhost';
