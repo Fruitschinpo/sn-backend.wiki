@@ -9,13 +9,15 @@
 mysql -u sortnight -p sortnight
 ```
 
-### Create sortnight user in database
+### Create sortnight database
 Once connected to the database server you can create the sortnight database:
 ```
 CREATE DATABASE sortnight; 
 USE sortnight;
 ```
 
+### Create sortnight user in database
+Once you have a sortnight database, and you're connected to the database server.
 Then create a sortnight user and give it access to the database:
 ```
 CREATE USER 'sortnight'@'localhost';
