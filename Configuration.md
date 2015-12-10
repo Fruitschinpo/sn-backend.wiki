@@ -8,6 +8,30 @@
 ```
 mysql -u sortnight -p sortnight
 ```
+
+### Create sortnight user in database
+Once connected to the database server you can create the sortnight database:
+```
+CREATE DATABASE sortnight; 
+USE sortnight;
+```
+
+Then create a sortnight user and give it access to the database:
+```
+CREATE USER 'sortnight'@'localhost';
+SET PASSWORD FOR 'sortnight'@'localhost' = PASSWORD('secret');
+GRANT ALL ON sortnight.* TO 'sortnight'@'localhost';
+```
+
+The user name is: sortnight, and it's password is "secret".
+
+You then need to add the database tables,relations and data. This is done by doing:
+(While logged in as your sortnight user, mysql -u sortnight -p)
+```
+SOURCE file.sql (The source for the db.sql file in the backend project, if you ran mysql -u sortnight -p inside the directory you could then just type,
+SOURCE db.sql)
+```
+
 ### DB-Conf
 Our database config looks like this:
 ```
