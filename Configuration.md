@@ -29,7 +29,7 @@ GRANT ALL ON sortnight.* TO 'sortnight'@'localhost';
 ### Create sortnight data in database
 To add database date, use the db.sql file as source. **Make sure that you connect to the database in the same folder as the db.sql file**.
 
-This is the folder you need to connect to mysql with.
+This is the folder you need to connect to mysql with
 [resources](https://github.com/Fruitschinpo/sn-backend/tree/master/resources)
 
 ```
