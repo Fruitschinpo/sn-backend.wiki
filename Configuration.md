@@ -19,20 +19,21 @@ USE sortnight;
 ### Create sortnight user in database
 Once you have a sortnight database, and you're connected to the database server.
 
-Then create a sortnight user and give it access to the database:
+Then create a sortnight user and give it access to the database. The user name is: sortnight, and it's password is "secret".
 ```
 CREATE USER 'sortnight'@'localhost';
 SET PASSWORD FOR 'sortnight'@'localhost' = PASSWORD('secret');
 GRANT ALL ON sortnight.* TO 'sortnight'@'localhost';
 ```
 
-The user name is: sortnight, and it's password is "secret".
+### Create sortnight data in database
+To add database date, use the db.sql file as source. **Make sure that you connect to the database in the same folder as the db.sql file**.
 
-You then need to add the database tables,relations and data. This is done by doing:
-(While logged in as your sortnight user, mysql -u sortnight -p)
+This is the folder you need to connect to mysql with.
+[resources](https://github.com/Fruitschinpo/sn-backend/tree/master/resources)
+
 ```
-SOURCE file.sql (The source for the db.sql file in the backend project, if you ran mysql -u sortnight -p inside the directory you could then just type,
-SOURCE db.sql)
+SOURCE db.sql
 ```
 
 ### DB-Conf
