@@ -60,3 +60,7 @@ We use the Jetty adapter and run it on port 3000.
 ```
 
 Change the config in [core.clj](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/core.clj)
+
+## Routes
+The routes of the server can be found in [core](https://github.com/Fruitschinpo/sn-backend/blob/master/src/sn_backend/core.clj)
+
