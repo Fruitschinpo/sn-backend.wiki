@@ -1,6 +1,7 @@
 ## Contents
 1. [Database](#database)
 2. [Server] (#server)
+3. [Routes] (#routes)
 
 ## Database
 
