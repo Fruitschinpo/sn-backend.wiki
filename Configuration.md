@@ -36,12 +36,17 @@ This is the folder you need to connect to mysql with
 ```
 SOURCE db.sql
 ```
-
+### Terminal
 After you've created the tables, you'll need to run with the movies profile of the project.
 ```
 lein with-profile movies run
 ```
 This will run the function that reads the movies in movies.clj and adds them to the database.
+
+### JAR
+If you have a jar file instead, sn-backend.database-SNAPSHOT-standalone.jar.
+Position yourself in the database-generation folder and run the jar file.
+
 
 ### DB-Conf
 Our database config looks like this:
