@@ -37,6 +37,12 @@ This is the folder you need to connect to mysql with
 SOURCE db.sql
 ```
 
+After you've created the tables, you'll need to run with the movies profile of the project.
+```
+lein with-profile movies run
+```
+This will run the function that reads the movies in movies.clj and adds them to the database.
+
 ### DB-Conf
 Our database config looks like this:
 ```
